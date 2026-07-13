@@ -64,6 +64,3 @@ python quiz_application.py
 - Add difficulty levels
 - Build a GUI version using Tkinter
 
-## 👨‍💻 Author
-
-**Vansh Sewani**
